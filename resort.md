@@ -112,7 +112,7 @@ fdtr-resort-management/
 
 ## Screenshots
 
-_Add dashboard, booking calendar, POS, and QR check-in screenshots here._
+![Material Stock Report](Material%20stock%20report.jpg)
 
 ## Contributing
 
