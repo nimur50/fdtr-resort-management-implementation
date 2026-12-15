@@ -9,6 +9,7 @@ An integrated resort ERP covering reservations, front desk, POS, recreation, inv
 > Replace the badges, screenshots, and tech stack below with what you actually use.
 
 ---
+![Material Stock Report](Material%20stock%20report.jpg)
 
 ## Why this project
 
@@ -112,7 +113,7 @@ fdtr-resort-management/
 
 ## Screenshots
 
-![Material Stock Report](Material%20stock%20report.jpg)
+
 
 ## Contributing
 
