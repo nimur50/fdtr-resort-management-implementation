@@ -88,17 +88,7 @@ cp .env.example .env     # set connection string, SMS keys, etc.
 
 ## Folder structure (suggested)
 
-```
-fdtr-resort-management/
-├── database/        # schema, stored procedures, seed data
-├── backend/         # API
-├── frontend/        # web app
-├── reports/         # RDL / Power BI files
-├── docs/            # BRD, user manuals, UAT scripts, diagrams
-├── .env.example
-├── LICENSE
-└── README.md
-```
+
 
 ## Roadmap
 
