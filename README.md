@@ -107,15 +107,6 @@ cp .env.example .env     # set connection string, SMS keys, etc.
 
 ## Contributing
 
-Issues and pull requests are welcome. Please open an issue first to discuss major changes.
-
-## Security note
-
-Never commit real guest data, ID images, passwords, API keys, or connection strings. Use `.env` and `.gitignore`, and publish only sample or anonymized data.
-
-## License
-
-MIT (see `LICENSE`)
 
 ## Author
 
